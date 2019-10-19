@@ -1,2 +1,1 @@
-1. Bixby Capsule
-================
+# 1. Bixby Capsule
