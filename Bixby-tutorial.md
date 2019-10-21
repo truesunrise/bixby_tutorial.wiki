@@ -5,6 +5,7 @@
 ## namespace
 * example
 * playground
-> Bixby developers studio에서 시뮬레이션 및 디버깅 할 수 있으나 빅스비 플랫폼 서버에 public submission 또는 private submission을 통하여 **단말에서 테스트 할 수는 없다.**
+> Bixby developers studio에서 시뮬레이션 및 디버깅 할 수 있으나 빅스비 플랫폼 서버에
+> public submission 또는 private submission을 통하여 **단말에서 테스트 할 수는 없다.**
 * 독특한 namespace 사용
 > Bixby developer center에 'namespace + 캡슐이름' 등록
