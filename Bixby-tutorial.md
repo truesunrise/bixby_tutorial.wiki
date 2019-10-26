@@ -17,5 +17,8 @@ public submission 또는 private submission을 통하여 **단말에서 테스�
 
 ### Bixby 서비스 아키텍처
 * 음성 인식과 자연어 이해 - ASR / NLU
-> ASR (Automatic Speech Recognition) :  **발화**를 문자로 변환하는 기술
-발화 : 사람이 말하는 음성 언어
+> ASR (Automatic Speech Recognition) :  **발화**를 문자로 변환하는 기술  
+**발화** : 사람이 말하는 음성 언어
+ex) 사람이 말함 -> Text : "오늘 서울 날씨 알려줘"
+* NLU (Natural Language Understanding) : 문장의 의미를 이해하는 기술
+ex) Text : "오늘 서울 날씨 알려줘" => 의미 분석 : 오늘/서울/날씨알려줘
