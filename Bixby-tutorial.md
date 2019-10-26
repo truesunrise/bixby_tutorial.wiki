@@ -10,3 +10,7 @@
 public submission 또는 private submission을 통하여 **단말에서 테스트 할 수는 없다.**
 * 독특한 namespace 사용
 > Bixby developer center에 'namespace + 캡슐이름' 등록
+
+## Bixby 서비스 아키텍처 Capsule 구조
+1. Bixby 서비스 아키텍처 (Client - Server 아키텍처)
+2. Capsule 구조 (모델링, 비즈니스 로직, UI/UX, 트레이닝)
